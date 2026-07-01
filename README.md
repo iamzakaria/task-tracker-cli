@@ -1,6 +1,6 @@
 # Task Tracker CLI
 
-A lightweight, zero-dependency command-line interface (CLI) to track and manage your tasks. Built as a solution for the [roadmap.sh Task Tracker project](https://roadmap.sh/projects/task-tracker).
+A lightweight, zero-dependency command-line interface (CLI) to track and manage your tasks.
 
 ## Features
 
